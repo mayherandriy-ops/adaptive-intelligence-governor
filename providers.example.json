@@ -1,0 +1,41 @@
+{
+  "monthly_budget_usd": 0,
+  "allow_external_public_data": false,
+  "automatic_fallback": true,
+  "providers": [
+    {
+      "name": "ollama",
+      "enabled": true,
+      "base_url": "http://127.0.0.1:11434",
+      "model": null
+    },
+    {
+      "name": "gemini",
+      "enabled": false,
+      "key_env": "GEMINI_API_KEY",
+      "model": null,
+      "require_verified_free_quota": true
+    },
+    {
+      "name": "groq",
+      "enabled": false,
+      "key_env": "GROQ_API_KEY",
+      "model": null,
+      "require_verified_free_quota": true
+    },
+    {
+      "name": "openrouter",
+      "enabled": false,
+      "key_env": "OPENROUTER_API_KEY",
+      "model": null,
+      "require_verified_free_quota": true
+    },
+    {
+      "name": "deepseek",
+      "enabled": false,
+      "key_env": "DEEPSEEK_API_KEY",
+      "model": null,
+      "paid": true
+    }
+  ]
+}
