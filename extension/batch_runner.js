@@ -1,0 +1,1 @@
+(function(g){async function run({items,execute,save,stopped}){let count=0;for(const item of items){if(stopped())return {count,stopped:true};const result=await execute(item);await save(item,result);count++}return {count,stopped:false}}const api={run};if(typeof module!=="undefined")module.exports=api;else g.AIGBatch=api})(globalThis);
